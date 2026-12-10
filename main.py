@@ -1,6 +1,6 @@
 import os
 
-ADVICE = "Your first user will paste a 3,000-line log at 2 a.m.; answer the one line that changed, not the 2,999 that didn't."
+ADVICE = "Your first user will paste a 3,000-line log at 2 a.m.; hunt down the one line that changed, not the 2,999 that didn't."
 
 def main():
     output_dir = os.environ.get("OUTPUT_DIR", "/output")
